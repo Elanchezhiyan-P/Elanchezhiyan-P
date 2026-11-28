@@ -192,8 +192,7 @@ I have delivered everything from **social media platforms and scalable APIs** to
 
 Fresh from [Medium](https://elanchezhiyan-p.medium.com) — updated automatically.
 
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- 📝 [I Built an AI Assistant That Actually Controls Windows &lpar;And It Can Run Entirely on Your PC&rpar;](https://elanchezhiyan-p.medium.com/i-built-an-ai-assistant-that-actually-controls-windows-and-it-can-run-entirely-on-your-pc-d0a9e272363c?source=rss-b9d3d2f4b25------2) — Oct 28, 2026- 📝 [I built a chatbot that answers questions about a database. The AI was the easy part.](https://elanchezhiyan-p.medium.com/i-built-a-chatbot-that-answers-questions-about-a-database-the-ai-was-the-easy-part-f6f0c1a01d09?source=rss-b9d3d2f4b25------2) — Oct 9, 2026- 📝 [I Built a Tool That Turns Medical Records Into Plain English. Here’s What I Learned.](https://elanchezhiyan-p.medium.com/i-built-a-tool-that-turns-medical-records-into-plain-english-heres-what-i-learned-d9e4104df96c?source=rss-b9d3d2f4b25------2) — Sep 19, 2026- 📝 [Building Production-Grade ASP.NET Core Apps: The Standards We Don’t Compromise On](https://elanchezhiyan-p.medium.com/building-production-grade-asp-net-core-apps-the-standards-we-dont-compromise-on-f61a50811528?source=rss-b9d3d2f4b25------2) — Apr 9, 2026- 📝 [I Got Tired of Juggling 5 Tabs to Manage Python Packages — So I Built a VS Code Extension](https://elanchezhiyan-p.medium.com/i-got-tired-of-juggling-5-tabs-to-manage-python-packages-so-i-built-a-vs-code-extension-058c59ed2593?source=rss-b9d3d2f4b25------2) — Apr 1, 2026<!-- BLOG-POST-LIST:END -->
 
 <br/>
 
