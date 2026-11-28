@@ -1,62 +1,90 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:6e40c9&height=220&section=header&text=Elanchezhiyan%20P&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Senior%20Full-Stack%20Engineer&descSize=22&descAlignY=60&animation=fadeIn" alt="Elanchezhiyan P" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:161b3d,100:1f6feb&height=240&section=header&text=Elanchezhiyan%20P&fontSize=58&fontColor=f0f6fc&fontAlignY=36&desc=Senior%20Full-Stack%20Engineer%20%C2%B7%20.NET%20%C2%B7%20Cloud%20%C2%B7%20AI&descSize=20&descColor=9db4d8&descAlignY=58&animation=fadeIn" alt="Elanchezhiyan P" />
 
-<a href="https://github.com/Elanchezhiyan-P">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=.NET+%7C+Cloud+%26+Distributed+Systems;Building+scalable+enterprise+%26+real-time+applications;Clean+architecture.+Performance-first+design.;7%2B+years+shipping+production-grade+systems" alt="Typing SVG" />
+<a href="https://codebyelan.in">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&height=40&lines=Building+scalable+enterprise+%26+real-time+systems;Clean+architecture.+Performance-first+design.;.NET+%C2%B7+React+%C2%B7+Azure+%C2%B7+AI-powered+tooling" alt="Typing SVG" />
 </a>
+
+<br/><br/>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-codebyelan.in-1f6feb?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=white)](https://codebyelan.in)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&labelColor=0d1117&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elanchezhiyan-p)
+[![Medium](https://img.shields.io/badge/MEDIUM-Articles-ffffff?style=for-the-badge&labelColor=0d1117&logo=medium&logoColor=white)](https://elanchezhiyan-p.medium.com)
+[![Email](https://img.shields.io/badge/EMAIL-Say%20hello-ea4335?style=for-the-badge&labelColor=0d1117&logo=gmail&logoColor=white)](mailto:elanche97@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=Elanchezhiyan-P&label=PROFILE+VIEWS&color=1f6feb&style=flat-square&labelColor=0d1117&base=5000" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Elanchezhiyan-P?label=FOLLOWERS&style=flat-square&logo=github&color=6e40c9&labelColor=0d1117" alt="Followers" />
+<img src="https://img.shields.io/badge/EXPERIENCE-7.2%20YEARS-238636?style=flat-square&labelColor=0d1117" alt="Experience" />
+<img src="https://img.shields.io/badge/TEAM%20LED-25%2B%20ENGINEERS-d29922?style=flat-square&labelColor=0d1117" alt="Team led" />
+
+</div>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-codebyelan.in-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://codebyelan.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elanchezhiyan-p)
-[![Medium](https://img.shields.io/badge/Medium-Read%20my%20blog-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://elanchezhiyan-p.medium.com)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elanche97@gmail.com)
+## ✦ About
 
-![Profile Views](https://komarev.com/ghpvc/?username=Elanchezhiyan-P&label=Profile+views&color=0e75b6&style=flat-square&base=5000)
-![Followers](https://img.shields.io/github/followers/Elanchezhiyan-P?label=Followers&style=flat-square&logo=github&color=6e40c9)
+I am a **Senior Full-Stack Developer** with over **7.2 years of hands-on experience**, specializing in the **.NET ecosystem (.NET Framework, .NET Core, MAUI)**, ReactJS, Node.js, Web API, and Python. I focus on designing and building **scalable, high-performance, production-grade systems** that solve real business problems.
 
-</div>
-
----
-
-## 🚀 About Me
-
-I am a **Senior Full-Stack Developer** with over **7.3 years of hands-on experience**, specializing in the **.NET ecosystem (.NET Framework, .NET Core, MAUI)**, ReactJS, Node.js, Web API, and Python. I focus on designing and building **scalable, high-performance, production-grade systems** that solve real business problems.
-
-Throughout my career, I have delivered solutions ranging from **social media platforms and scalable APIs** to **enterprise system integrations and IoT-based applications**. I regularly work on complex integrations involving third-party platforms, background processing, and real-time communication systems.
-
-I strongly believe in **clean architecture, maintainable code, and performance-first design**. I work comfortably in **Agile environments**, collaborate closely with cross-functional teams, and take ownership of systems from design to production and long-term maintenance.
+I have delivered everything from **social media platforms and scalable APIs** to **enterprise integrations and IoT-based applications**, often involving third-party platforms, background processing, and real-time communication. I believe in **clean architecture, maintainable code, and performance-first design**, and I take ownership of systems from design through production and long-term maintenance.
 
 <table>
   <tr>
-    <td align="center"><b>7+</b><br/>Years of experience</td>
-    <td align="center"><b>25+</b><br/>Engineers led across 5 teams</td>
-    <td align="center"><b>8+</b><br/>Platform integrations</td>
-    <td align="center"><b>3</b><br/>Core domains: Web, IoT, Real-time</td>
+    <td width="50%" valign="top">
+
+**🧭 What I do**
+- Design and ship enterprise-grade web & mobile systems
+- Integrate ERP, CRM and workflow platforms
+- Build real-time, IoT and PLC-connected applications
+- Lead teams and raise engineering standards
+
+</td>
+    <td width="50%" valign="top">
+
+**⚡ How I work**
+- Clean Architecture, SOLID, Microservices
+- CI/CD, automated testing and observability
+- Agile delivery with cross-functional teams
+- Experimenting with AI-assisted developer tools
+
+</td>
   </tr>
 </table>
 
----
+<br/>
 
-## 🧰 Tech Stack
+## ✦ Featured Projects
 
 <div align="center">
 
-| | Technologies |
-|:--|:--|
-| **💻 Languages** | <img src="https://skillicons.dev/icons?i=cs,java,python,js,ts,html,css" /> |
-| **⚙️ Frameworks** | <img src="https://skillicons.dev/icons?i=dotnet,react,nodejs,express,jquery,electron" /> |
-| **☁️ Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=azure,aws,docker,githubactions,jenkins" /> |
-| **🗄️ Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite" /> |
-| **🧪 Testing** | <img src="https://skillicons.dev/icons?i=selenium" /> |
-| **🛠️ Tools** | <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,figma" /> |
+<a href="https://github.com/Elanchezhiyan-P/tessa-windows-assistant"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Elanchezhiyan-P&repo=tessa-windows-assistant&theme=tokyonight&hide_border=true&border_radius=12" alt="tessa-windows-assistant" /></a>
+<a href="https://github.com/Elanchezhiyan-P/ai-requirement-analyzer-estimator"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Elanchezhiyan-P&repo=ai-requirement-analyzer-estimator&theme=tokyonight&hide_border=true&border_radius=12" alt="ai-requirement-analyzer-estimator" /></a>
+
+<a href="https://github.com/Elanchezhiyan-P/datapilot-ai"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Elanchezhiyan-P&repo=datapilot-ai&theme=tokyonight&hide_border=true&border_radius=12" alt="datapilot-ai" /></a>
+<a href="https://github.com/Elanchezhiyan-P/clinical-document-parser"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Elanchezhiyan-P&repo=clinical-document-parser&theme=tokyonight&hide_border=true&border_radius=12" alt="clinical-document-parser" /></a>
 
 </div>
 
----
+<br/>
 
-## 🔧 Skills & Core Competencies
+## ✦ Tech Stack
+
+<div align="center">
+
+<table>
+  <tr><td align="right"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=cs,java,python,js,ts,html,css&theme=dark" /></td></tr>
+  <tr><td align="right"><b>Frameworks</b></td><td><img src="https://skillicons.dev/icons?i=dotnet,react,nodejs,express,jquery,electron&theme=dark" /></td></tr>
+  <tr><td align="right"><b>Cloud & DevOps</b></td><td><img src="https://skillicons.dev/icons?i=azure,aws,docker,githubactions,jenkins&theme=dark" /></td></tr>
+  <tr><td align="right"><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&theme=dark" /></td></tr>
+  <tr><td align="right"><b>Testing</b></td><td><img src="https://skillicons.dev/icons?i=selenium&theme=dark" /></td></tr>
+  <tr><td align="right"><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,figma&theme=dark" /></td></tr>
+</table>
+
+</div>
+
+<br/>
+
+## ✦ Core Competencies
 
 <details open>
 <summary><b>Languages & Frameworks</b></summary>
@@ -144,52 +172,57 @@ I strongly believe in **clean architecture, maintainable code, and performance-f
 
 </details>
 
----
+<br/>
 
-## 🏆 Key Achievements
+## ✦ Key Achievements
 
-- 🏥 Led development of **social media** and **hospital inventory management systems**
-- 👥 Managed **5 cross-functional teams with 25+ engineers**
-- 🔌 Delivered integrations with **QuickBooks, NetSuite, HubSpot, ServiceNow**
-- 🏭 Built **PLC-integrated inventory and automation systems**
-- ⚡ Reduced release effort and errors through **CI/CD, automation testing, and reporting pipelines**
+> 🏥 Led development of **social media** and **hospital inventory management systems**
+>
+> 👥 Managed **5 cross-functional teams with 25+ engineers**
+>
+> 🔌 Delivered integrations with **QuickBooks, NetSuite, HubSpot, ServiceNow**
+>
+> 🏭 Built **PLC-integrated inventory and automation systems**
+>
+> ⚡ Reduced release effort and errors through **CI/CD, automation testing, and reporting pipelines**
 
----
+<br/>
 
-## ✍️ Blog & Writing
+## ✦ Latest Articles
 
-Articles on [Medium](https://elanchezhiyan-p.medium.com):
+Fresh from [Medium](https://elanchezhiyan-p.medium.com) — updated automatically.
 
-- 🔐 Cookie Auth for Web and JWT Auth for API — Hybrid model (.NET 7)
-- 💉 Dependency Injection in C#
-- 📧 Accessing Outlook Emails using OAuth 2.0
-- 🔔 Blog Subscription System using Events
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
----
+<br/>
 
-## 📊 GitHub Stats
+## ✦ GitHub Stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Elanchezhiyan-P&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elanchezhiyan-P&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Elanchezhiyan-P&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elanchezhiyan-P&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=Elanchezhiyan-P&theme=github-dark&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Elanchezhiyan-P&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
 
-<img src="https://ghchart.rshah.org/58a6ff/Elanchezhiyan-P" alt="Contribution chart" />
+<img src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 
 </div>
 
----
+<br/>
 
-## 📬 Contact
-
-- 📧 **Email:** [elanche97@gmail.com](mailto:elanche97@gmail.com) · [elanche97@hotmail.com](mailto:elanche97@hotmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/elanchezhiyan-p](https://www.linkedin.com/in/elanchezhiyan-p)
-- 🌐 **Portfolio:** [codebyelan.in](https://codebyelan.in)
+## ✦ Let's Connect
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0A66C2&height=120&section=footer" alt="" />
+Open to interesting problems, collaborations and conversations about building great software.
+
+[![Portfolio](https://img.shields.io/badge/codebyelan.in-1f6feb?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=white)](https://codebyelan.in)
+[![Gmail](https://img.shields.io/badge/elanche97@gmail.com-ea4335?style=for-the-badge&labelColor=0d1117&logo=gmail&logoColor=white)](mailto:elanche97@gmail.com)
+[![Hotmail](https://img.shields.io/badge/elanche97@hotmail.com-0078d4?style=for-the-badge&labelColor=0d1117&logo=microsoftoutlook&logoColor=white)](mailto:elanche97@hotmail.com)
+[![LinkedIn](https://img.shields.io/badge/elanchezhiyan--p-0A66C2?style=for-the-badge&labelColor=0d1117&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elanchezhiyan-p)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,55:161b3d,100:0d1117&height=120&section=footer" alt="" />
 
 </div>
