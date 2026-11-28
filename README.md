@@ -205,7 +205,8 @@ Fresh from [Medium](https://elanchezhiyan-p.medium.com) — updated automaticall
 
 <img src="https://streak-stats.demolab.com?user=Elanchezhiyan-P&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
 
-<img src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+<br/><br/>
+<img width="100%" src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 
 </div>
 
