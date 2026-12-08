@@ -57,11 +57,11 @@ I have delivered everything from **social media platforms and scalable APIs** to
 
 <div align="center">
 
-<a href="https://github.com/Elanchezhiyan-P/tessa-windows-assistant"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Elanchezhiyan-P&repo=tessa-windows-assistant&theme=tokyonight&hide_border=true&border_radius=12" alt="tessa-windows-assistant" /></a>
-<a href="https://github.com/Elanchezhiyan-P/ai-requirement-analyzer-estimator"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Elanchezhiyan-P&repo=ai-requirement-analyzer-estimator&theme=tokyonight&hide_border=true&border_radius=12" alt="ai-requirement-analyzer-estimator" /></a>
+<a href="https://github.com/Elanchezhiyan-P/tessa-windows-assistant"><img width="49%" src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/pin-tessa-windows-assistant.svg" alt="tessa-windows-assistant" /></a>
+<a href="https://github.com/Elanchezhiyan-P/ai-requirement-analyzer-estimator"><img width="49%" src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/pin-ai-requirement-analyzer-estimator.svg" alt="ai-requirement-analyzer-estimator" /></a>
 
-<a href="https://github.com/Elanchezhiyan-P/datapilot-ai"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Elanchezhiyan-P&repo=datapilot-ai&theme=tokyonight&hide_border=true&border_radius=12" alt="datapilot-ai" /></a>
-<a href="https://github.com/Elanchezhiyan-P/clinical-document-parser"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Elanchezhiyan-P&repo=clinical-document-parser&theme=tokyonight&hide_border=true&border_radius=12" alt="clinical-document-parser" /></a>
+<a href="https://github.com/Elanchezhiyan-P/datapilot-ai"><img width="49%" src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/pin-datapilot-ai.svg" alt="datapilot-ai" /></a>
+<a href="https://github.com/Elanchezhiyan-P/clinical-document-parser"><img width="49%" src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/pin-clinical-document-parser.svg" alt="clinical-document-parser" /></a>
 
 </div>
 
@@ -201,8 +201,8 @@ Fresh from [Medium](https://elanchezhiyan-p.medium.com) — updated automaticall
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Elanchezhiyan-P&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elanchezhiyan-P&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
+<img height="180" src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/stats.svg" alt="GitHub stats" />
+<img height="180" src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/top-langs.svg" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=Elanchezhiyan-P&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
 
