@@ -15,7 +15,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Elanchezhiyan-P&label=PROFILE+VIEWS&color=1f6feb&style=flat-square&labelColor=0d1117&base=5000" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/Elanchezhiyan-P?label=FOLLOWERS&style=flat-square&logo=github&color=6e40c9&labelColor=0d1117" alt="Followers" />
-<img src="https://img.shields.io/badge/EXPERIENCE-7.2%20YEARS-238636?style=flat-square&labelColor=0d1117" alt="Experience" />
+<img src="https://img.shields.io/badge/EXPERIENCE-7.3%20YEARS-238636?style=flat-square&labelColor=0d1117" alt="Experience" />
 <img src="https://img.shields.io/badge/TEAM%20LED-25%2B%20ENGINEERS-d29922?style=flat-square&labelColor=0d1117" alt="Team led" />
 
 </div>
@@ -24,7 +24,7 @@
 
 ## ✦ About
 
-I am a **Senior Full-Stack Developer** with over **7.2 years of hands-on experience**, specializing in the **.NET ecosystem (.NET Framework, .NET Core, MAUI)**, ReactJS, Node.js, Web API, and Python. I focus on designing and building **scalable, high-performance, production-grade systems** that solve real business problems.
+I am a **Senior Full-Stack Developer** with over **7.3 years of hands-on experience**, specializing in the **.NET ecosystem (.NET Framework, .NET Core, MAUI)**, ReactJS, Node.js, Web API, and Python. I focus on designing and building **scalable, high-performance, production-grade systems** that solve real business problems.
 
 I have delivered everything from **social media platforms and scalable APIs** to **enterprise integrations and IoT-based applications**, often involving third-party platforms, background processing, and real-time communication. I believe in **clean architecture, maintainable code, and performance-first design**, and I take ownership of systems from design through production and long-term maintenance.
 
