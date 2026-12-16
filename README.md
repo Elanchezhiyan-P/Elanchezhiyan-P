@@ -53,6 +53,26 @@ I have delivered everything from **social media platforms and scalable APIs** to
 
 <br/>
 
+## ✦ whoami
+
+<div align="center">
+
+```ts
+const elan = {
+  name: "Elanchezhiyan P",
+  role: "Senior Full-Stack Engineer",
+  leads: "25+ engineers",
+  stack: [".NET", "React", "Node.js", "Python", "Azure"],
+  focus: ["Clean architecture", "Real-time systems", "Performance"],
+  exploring: ["AI-assisted developer tools"],
+  portfolio: "https://codebyelan.in",
+};
+```
+
+</div>
+
+<br/>
+
 ## ✦ Featured Projects
 
 <div align="center">
@@ -206,7 +226,11 @@ Fresh from [Medium](https://elanchezhiyan-p.medium.com) — updated automaticall
 <img src="https://streak-stats.demolab.com?user=Elanchezhiyan-P&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
 
 <br/><br/>
-<img width="100%" src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/github-contribution-grid-snake.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/Elanchezhiyan-P/Elanchezhiyan-P/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+</picture>
 
 </div>
 
